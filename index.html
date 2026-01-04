@@ -1,0 +1,345 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Semantic Coding</title>
+    <link rel="stylesheet" href="styles.css" />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Ubuntu:wght@400;700&display=swap"
+      rel="stylesheet"
+    />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css"
+    />
+  </head>
+  <body>
+    <header class="nav-header" id="home">
+      <nav class="navbar">
+        <div class="logo">
+          <img src="images/logo.webp" alt="Logo" class="logo-img" />
+          <span>drinkers</span>
+        </div>
+
+        <div class="menu">
+          <ul>
+            <li><a href="#home">Home</a></li>
+            <li><a href="#drinks">Drinks</a></li>
+            <li><a href="#bestsellers">Best Sellers</a></li>
+            <li><a href="#contact">Contact Us</a></li>
+            <li>
+              <a href="cart.html"> <i class="fa-solid fa-cart-shopping"></i></a>
+            </li>
+          </ul>
+
+          <div class="login">
+            <button class="small-btn"><a href="login.html">Sign In</a></button>
+            <span>/</span>
+            <button class="small-btn"><a href="signup.html">Sign Up</a></button>
+          </div>
+        </div>
+
+        <div class="burger-menu">☰</div>
+      </nav>
+
+      <div class="hero">
+        <div class="hero-content">
+          <h6>Come and taste our new flavors</h6>
+          <h2>Sweet & Tasty</h2>
+          <p>
+            Discover the perfect blend of smooth, rich, and refreshing drinks —
+            crafted with love and bursting with flavor. Come try our newest
+            selection today!
+          </p>
+          <div class="hero-buttons">
+            <button class="btn-primary">
+              <a href="#drinks">Buy Now</a>
+            </button></button>
+            <button class="btn-outline">
+              <a href="#contact">More info</a>
+            </button>
+          </div>
+        </div>
+
+        <div class="hero-image">
+          <div class="circle circle-1"></div>
+          <div class="circle circle-2"></div>
+          <div class="circle circle-3"></div>
+          <div class="circle circle-4"></div>
+          <img src="images/headerImg.png" alt="Drinks" />
+        </div>
+      </div>
+    </header>
+    <section class="drinks-section" id="drinks">
+      <h2 class="section-title">Drinks</h2>
+      <div class="slider-container">
+        <button class="slider-btn prev-btn">&#10094;</button>
+
+        <div class="drinks-slider">
+          <div class="drink-card">
+            <img src="images/Strawberry-boba.png" alt="Drink 5" />
+            <h3>Strawberry bobar</h3>
+            <p>Strawberry with boba and milk</p>
+            <button
+              class="btn-add"
+              data-name="Strawberry-boba"
+              data-price="80.00"
+              data-image="images/Strawberry-boba.png"
+            >
+              Add to Basket
+            </button>
+          </div>
+          <div class="drink-card">
+            <img src="images/Matcha-Boba.png" alt="Drink 5" />
+            <h3>Matcha-Boba</h3>
+            <p>Boba With matcha and Milk</p>
+            <button
+              class="btn-add"
+              data-name="Matcha Boba"
+              data-price="6.00"
+              data-image="images/Matcha-Boba.png"
+            >
+              Add to Basket
+            </button>
+          </div>
+          <div class="drink-card">
+            <img src="images/ChocolateShake.png" alt="Drink 4" />
+            <h3>Chocolate Shake</h3>
+            <p>Creamy chocolate milkshake.</p>
+            <button
+              class="btn-add"
+              data-name="Chocolate Shake"
+              data-price="60.00"
+              data-image="images/ChocolateShake.png"
+            >
+              Add to Basket
+            </button>
+          </div>
+          <div class="drink-card">
+            <img src="images/strawberryFizz.png" alt="Drink 1" />
+            <h3>Strawberry Fizz</h3>
+            <p>Refreshing strawberry soda with mint.</p>
+            <button
+              class="btn-add"
+              data-name="Strawberry Fizz"
+              data-price="20.00"
+              data-image="images/strawberryFizz.png"
+            >
+              Add to Basket
+            </button>
+          </div>
+
+          <div class="drink-card">
+            <img src="images/blueLagoon.png" alt="Drink 2" />
+            <h3>Blue Lagoon</h3>
+            <p>Cool blue mix with lemon zest.</p>
+            <button
+              class="btn-add"
+              data-name="Blue Lagoon"
+              data-price="40.00"
+              data-image="images/blueLagoon.png"
+            >
+              Add to Basket
+            </button>
+          </div>
+
+          <div class="drink-card">
+            <img src="images/magnoSplash.png" alt="Drink 3" />
+            <h3>Mango Splash</h3>
+            <p>Sweet mango juice with ice.</p>
+            <button
+              class="btn-add"
+              data-name="Mango Splash"
+              data-price="40.00"
+              data-image="images/magnoSplash.png"
+            >
+              Add to Basket
+            </button>
+          </div>
+
+          <div class="drink-card">
+            <img src="images/peechCooler.png" alt="Drink 5" />
+            <h3>Peach Cooler</h3>
+            <p>Fresh peach juice with ice cubes.</p>
+            <button
+              class="btn-add"
+              data-name="Peach Cooler"
+              data-price="50.00"
+              data-image="images/peechCooler.png"
+            >
+              Add to Basket
+            </button>
+          </div>
+        </div>
+
+        <button class="slider-btn next-btn">&#10095;</button>
+      </div>
+    </section>
+
+    <section class="bestsellers" id="bestsellers">
+      <h2 class="section-title">Best Sellers</h2>
+
+      <div class="cards">
+        <div class="card active">
+          <img src="images/Latte.png" alt="Iced Latte" />
+          <h3>Iced Latte</h3>
+          <p>Freshly brewed espresso over ice with creamy milk.</p>
+          <button
+            class="btn-add"
+            data-name="Iced Latte"
+            data-price="60.00"
+            data-image="images/Latte.png"
+          >
+            Add to Basket
+          </button>
+        </div>
+
+        <div class="card">
+          <img src="images\caramel_iced.png" alt="caramel_iced_Latte" />
+          <h3>Caramel Iced Latte</h3>
+          <p>Caramel and espresso combined to perfection.</p>
+          <button
+            class="btn-add"
+            data-name="Caramel Iced Latte"
+            data-price="70.00"
+            data-image="images/caramel_iced.png"
+          >
+            Add to Basket
+          </button>
+        </div>
+
+        <div class="card">
+          <img src="images/biscoff_frappe.png" alt="biscoff_frappe" />
+          <h3>Biscoff Frappe</h3>
+          <p>A fun twist with whipped cream and bisscoff crumbs.</p>
+          <button
+            class="btn-add"
+            data-name="Biscoff Frappe"
+            data-price="70.00"
+            data-image="images/biscoff_frappe.png"
+          >
+            Add to Basket
+          </button>
+        </div>
+
+        <div class="card">
+          <img src="images/iced_mocha.png" alt="Mocha Frappe" />
+          <h3>Mocha Frappe</h3>
+          <p>Rich chocolate and espresso blended into a creamy delight.</p>
+          <button
+            class="btn-add"
+            data-name="Mocha Frappe"
+            data-price="60.00"
+            data-image="images/iced_mocha.png"
+          >
+            Add to Basket
+          </button>
+        </div>
+
+        <div class="card">
+          <img
+            src="images/Caramel_Pumpkin_Spice_Iced_Coffee.png"
+            alt="Caramel_Pumpkin_Spice_Iced_Coffee"
+          />
+          <h3>Caramel Pumpkin Spice Iced Coffee</h3>
+          <p>
+            Sweet caramel layered with steamed milk and a hint of pumpkin spice
+          </p>
+          <button
+            class="btn-add"
+            data-name="Caramel Pumpkin Spice Iced Coffee"
+            data-price="80.00"
+            data-image="images/Caramel_Pumpkin_Spice_Iced_Coffee.png"
+          >
+            Add to Basket
+          </button>
+        </div>
+      </div>
+    </section>
+    <section class="contact-section" id="contact">
+      <h2 class="section-title">Contact Us</h2>
+
+      <div class="contact-container">
+        <div class="contact-info">
+          <h3>Get in Touch</h3>
+          <p>
+            We’d love to hear from you! Whether you have a question, feedback,
+            or a special request — drop us a message anytime.
+          </p>
+
+          <div class="info-item">
+            <i class="fa-solid fa-location-dot"></i>
+            <p>123 Main Street, Cairo, Egypt</p>
+          </div>
+
+          <div class="info-item">
+            <i class="fa-solid fa-phone"></i>
+            <p>+20 123 456 7890</p>
+          </div>
+
+          <div class="info-item">
+            <i class="fa-solid fa-envelope"></i>
+            <p>contact@yourbrand.com</p>
+          </div>
+
+          <div class="social-icons">
+            <a href="#"><i class="fa-brands fa-facebook-f"></i></a>
+            <a href="#"><i class="fa-brands fa-instagram"></i></a>
+            <a href="#"><i class="fa-brands fa-twitter"></i></a>
+          </div>
+        </div>
+
+        <form class="contact-form">
+          <div class="input-group">
+            <input type="text" placeholder="Your Name" required />
+          </div>
+          <div class="input-group">
+            <input type="email" placeholder="Your Email" required />
+          </div>
+          <div class="input-group">
+            <textarea rows="5" placeholder="Your Message" required></textarea>
+          </div>
+          <button type="submit" class="contact-btn">Send Message</button>
+        </form>
+      </div>
+    </section>
+    <footer class="footer">
+      <div class="footer-container">
+        <div class="footer-logo">
+          <img src="images/logo.webp" alt="Drinkers Logo" />
+          <h3>drinkers</h3>
+          <p>Your daily dose of flavor and freshness.</p>
+        </div>
+
+        <div class="footer-links">
+          <h4>Quick Links</h4>
+          <ul>
+            <li><a href="#home">Home</a></li>
+            <li><a href="#drinks">Drinks</a></li>
+            <li><a href="#bestsellers">Best Sellers</a></li>
+            <li><a href="#contact">Contact Us</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-contact">
+          <h4>Contact Info</h4>
+          <p><i class="fa-solid fa-location-dot"></i> Cairo, Egypt</p>
+          <p><i class="fa-solid fa-phone"></i> +20 123 456 7890</p>
+          <p><i class="fa-solid fa-envelope"></i> hello@drinkers.com</p>
+        </div>
+
+        <div class="footer-social">
+          <h4>Follow Us</h4>
+          <div class="social-icons">
+            <a href="#"><i class="fa-brands fa-facebook-f"></i></a>
+            <a href="#"><i class="fa-brands fa-instagram"></i></a>
+            <a href="#"><i class="fa-brands fa-twitter"></i></a>
+          </div>
+        </div>
+      </div>
+    </footer>
+
+    <script src="script.js" defer></script>
+  </body>
+</html>

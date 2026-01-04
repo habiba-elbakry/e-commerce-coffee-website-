@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Your Cart - Drinkers</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <nav class="navbar">
+      <div class="logo">
+        <img src="images/logo.webp" alt="Logo" class="logo-img" />
+        <span>Drinkers</span>
+      </div>
+      <div class="menu">
+        <ul>
+          <li><a href="index.html#home">Home</a></li>
+          <li><a href="index.html#drinks">Drinks</a></li>
+          <li><a href="index.html#bestsellers">Best Sellers</a></li>
+          <li><a href="index.html#contact">Contact Us</a></li>
+
+          <div class="login">
+            <button class="small-btn"><a href="account.html">Account</a></button>
+
+        </ul>
+      </div>
+    </nav>
+
+    <section class="cart-container">
+      <h2>Your Cart</h2>
+      <div id="cartItems"></div>
+      <h3 id="total"></h3>
+      <div class="cart-buttons">
+      <button id="clearCart" class="clear-cart">Clear Cart</button>
+      <button id="proceed" class="proceed">proceed to buy</button>
+      </div>
+    </section>
+
+    <script>
+      const cartItemsContainer = document.getElementById("cartItems");
+      const totalDisplay = document.getElementById("total");
+      const clearCartBtn = document.getElementById("clearCart");
+
+      let cart = JSON.parse(localStorage.getItem("cart")) || [];
+
+      function renderCart() {
+        cartItemsContainer.innerHTML = "";
+        let total = 0;
+
+        if (cart.length === 0) {
+          cartItemsContainer.innerHTML = "<p>Your cart is empty.</p>";
+          totalDisplay.textContent = "";
+          return;
+        }
+
+        cart.forEach((item, index) => {
+          total += item.price * item.quantity;
+          const div = document.createElement("div");
+          div.classList.add("cart-item");
+          div.innerHTML = `
+          <img src="${item.image}" alt="${item.name}" class="cart-img">
+          <div>
+            <h4>${item.name}</h4>
+            <p>Price: $${item.price}</p>
+            <p>Quantity: ${item.quantity}</p>
+            <button onclick="removeItem(${index})">Remove</button>
+          </div>
+        `;
+          cartItemsContainer.appendChild(div);
+        });
+
+        totalDisplay.textContent = "Total: $" + total.toFixed(2);
+      }
+
+      function removeItem(index) {
+        cart.splice(index, 1);
+        localStorage.setItem("cart", JSON.stringify(cart));
+        renderCart();
+      }
+
+      clearCartBtn.addEventListener("click", () => {
+        localStorage.removeItem("cart");
+        cart = [];
+        renderCart();
+      });
+
+      renderCart();
+    </script>
+  </body>
+</html>
